@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d7602bca-6a8a-4856-8064-8ea19357a12f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Gues the number.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/guess_the_num.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="4.075720884131015E-256" />
+      <entry key="MS500" value="1.454447744631251E-51" />
+      <entry key="S2" value="3.284272644900074E-13" />
+      <entry key="S5" value="1.5388385329941206E-5" />
+      <entry key="S10" value="0.005547680241802768" />
+      <entry key="S30" value="0.282009244182097" />
+      <entry key="S60" value="0.8861500929414243" />
+      <entry key="M2" value="3.24990250882615" />
+      <entry key="M5" value="16.620836934492484" />
+      <entry key="M10" value="42.97203557463711" />
+      <entry key="M15" value="66.98804412557352" />
+      <entry key="M30" value="114.8805185948693" />
+      <entry key="H1" value="156.5165222520148" />
+      <entry key="H2" value="184.53334565346768" />
+      <entry key="H4" value="200.86603343351604" />
+      <entry key="D1" value="215.84361772462165" />
+      <entry key="W1" value="218.54568132016178" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000166060895069" />
+      <entry key="S2" value="1.1135185522152917" />
+      <entry key="S5" value="1.4188257351079225" />
+      <entry key="S10" value="1.6497160571224125" />
+      <entry key="S30" value="2.0325973619645294" />
+      <entry key="S60" value="2.5208690594095864" />
+      <entry key="M2" value="3.43203117759206" />
+      <entry key="M5" value="6.728459676741413" />
+      <entry key="M10" value="11.97118959954603" />
+      <entry key="M15" value="15.848990680294362" />
+      <entry key="M30" value="22.35020195917269" />
+      <entry key="H1" value="27.286649034849233" />
+      <entry key="H2" value="30.378992528045192" />
+      <entry key="H4" value="32.11716017212777" />
+      <entry key="D1" value="33.675562611431126" />
+      <entry key="W1" value="33.95338345050136" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.005839254877480227" />
+      <entry key="MS500" value="0.3575550394306338" />
+      <entry key="S2" value="0.8608114500083272" />
+      <entry key="S5" value="1.2797842239834194" />
+      <entry key="S10" value="1.5720662303185153" />
+      <entry key="S30" value="2.275910173351829" />
+      <entry key="S60" value="3.378999019784984" />
+      <entry key="M2" value="6.657610949738863" />
+      <entry key="M5" value="23.31649056152081" />
+      <entry key="M10" value="54.9019732106534" />
+      <entry key="M15" value="82.79490692851543" />
+      <entry key="M30" value="137.19594501212146" />
+      <entry key="H1" value="183.78016346977236" />
+      <entry key="H2" value="214.89900755391272" />
+      <entry key="H4" value="232.97600555149577" />
+      <entry key="D1" value="249.51790335844902" />
+      <entry key="W1" value="252.49888032269672" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NsNjILwLQmynNiQOrg0U2CPOT6" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.guess_the_num.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-a73a50669f77-05d4fc6e3bdb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.9005.85" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d7602bca-6a8a-4856-8064-8ea19357a12f" name="Changes" comment="" />
+      <created>1798031948832</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798031948832</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/guess_the_num.py</url>
+          <line>52</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
